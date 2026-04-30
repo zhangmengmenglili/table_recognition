@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表格标注工具</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="lib/fabric.min.js"></script>
+</head>
+<body>
+    <!-- 工具栏 -->
+    <div id="toolbar">
+        <div class="toolbar-group">
+            <select id="pdf-select" title="选择PDF">
+                <option value="">-- 选择 PDF --</option>
+            </select>
+            <button id="btn-convert" title="转换PDF为图片">转换PDF</button>
+            <span class="separator">|</span>
+            <button id="btn-prev-page" title="上一页">&lt;&lt;</button>
+            <span id="page-info">第 0/0 页</span>
+            <button id="btn-next-page" title="下一页">&gt;&gt;</button>
+        </div>
+        <div class="toolbar-group">
+            <button id="btn-mode-select" class="mode-btn active" title="选择模式 (V)">选择</button>
+            <button id="btn-mode-draw" class="mode-btn" title="绘制模式 (D)">绘制</button>
+            <button id="btn-mode-kv" class="mode-btn" title="KV配对模式 (K)">配对KV</button>
+            <button id="btn-mode-table" class="mode-btn" title="表格分组模式 (T)">分组表格</button>
+            <button id="btn-mode-nest" class="mode-btn" title="嵌套模式 (N)">嵌套</button>
+        </div>
+        <div class="toolbar-group">
+            <button id="btn-zoom-out" title="缩小">-</button>
+            <span id="zoom-level">100%</span>
+            <button id="btn-zoom-in" title="放大">+</button>
+            <button id="btn-zoom-fit" title="适应窗口">适应</button>
+            <span class="separator">|</span>
+            <button id="btn-detect" title="运行表格结构检测">运行检测</button>
+            <button id="btn-undo" title="撤销 (Ctrl+Z)">撤销</button>
+            <button id="btn-redo" title="重做 (Ctrl+Shift+Z)">重做</button>
+            <span class="separator">|</span>
+            <button id="btn-save" title="保存当前标注进度到 annotations/ (Ctrl+S)">💾 保存进度</button>
+            <button id="btn-save-template" title="将标注导出为提取模板到 templates/">📋 导出模板</button>
+        </div>
+    </div>
+
+    <!-- 主内容区 -->
+    <div id="main-content">
+        <!-- 侧边栏 -->
+        <div id="sidebar">
+            <div class="sidebar-section">
+                <h3>框信息</h3>
+                <div id="box-info">
+                    <p class="hint">选择一个框查看详情</p>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <h3>标签 <span class="hint">(数字键 1-5)</span></h3>
+                <div id="label-buttons">
+                    <button class="label-btn" data-label="key" style="--label-color: #e74c3c">1. Key</button>
+                    <button class="label-btn" data-label="value" style="--label-color: #3498db">2. Value</button>
+                    <button class="label-btn" data-label="header_cell" style="--label-color: #e67e22">3. Header Cell</button>
+                    <button class="label-btn" data-label="row_value" style="--label-color: #9b59b6">4. Row Value</button>
+                    <button class="label-btn" data-label="standalone" style="--label-color: #95a5a6">5. Standalone</button>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <h3>文本</h3>
+                <textarea id="box-text" placeholder="输入文本..." rows="2" disabled></textarea>
+            </div>
+            <div class="sidebar-section">
+                <h3>坐标 (像素)</h3>
+                <div id="coord-inputs">
+                    <div class="coord-row">
+                        <label>X1</label><input type="number" id="coord-x1" disabled>
+                        <label>Y1</label><input type="number" id="coord-y1" disabled>
+                    </div>
+                    <div class="coord-row">
+                        <label>X2</label><input type="number" id="coord-x2" disabled>
+                        <label>Y2</label><input type="number" id="coord-y2" disabled>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <h3>关系</h3>
+                <div id="relationship-info">
+                    <p class="hint">选择配对/分组模式建立关系</p>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <h3>关系树</h3>
+                <div id="relationship-tree"></div>
+            </div>
+        </div>
+
+        <!-- Canvas 区域 -->
+        <div id="canvas-wrapper">
+            <canvas id="annotation-canvas"></canvas>
+        </div>
+    </div>
+
+    <!-- 状态栏 -->
+    <div id="statusbar">
+        <span id="status-save">已保存</span>
+        <span class="separator">|</span>
+        <span id="status-mode">模式: 选择</span>
+        <span class="separator">|</span>
+        <span id="status-boxes">框数: 0</span>
+        <span class="separator">|</span>
+        <span id="status-cursor">坐标: 0, 0</span>
+    </div>
+
+    <!-- JS 模块 -->
+    <script src="js/api.js"></script>
+    <script src="js/canvas.js"></script>
+    <script src="js/box_manager.js"></script>
+    <script src="js/relationship.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/extraction.js"></script>
+    <script src="js/toolbar.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

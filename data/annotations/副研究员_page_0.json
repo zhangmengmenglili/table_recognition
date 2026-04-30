@@ -1,0 +1,1020 @@
+{
+  "version": "1.0",
+  "source_file": "",
+  "page_index": 0,
+  "image_file": "副研究员_page_0.png",
+  "image_width": 3508,
+  "image_height": 2481,
+  "boxes": [
+    {
+      "id": "cell_0001",
+      "bbox": [
+        116.0,
+        241.0,
+        224.0,
+        412.0
+      ],
+      "label": "key",
+      "text": "姓名",
+      "confidence": 0.9996,
+      "manual": false
+    },
+    {
+      "id": "cell_0002",
+      "bbox": [
+        226.0,
+        244.0,
+        462.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0003",
+      "bbox": [
+        463.0,
+        244.0,
+        596.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "性别",
+      "confidence": 0.9995,
+      "manual": false
+    },
+    {
+      "id": "cell_0004",
+      "bbox": [
+        598.0,
+        244.0,
+        683.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0005",
+      "bbox": [
+        685.0,
+        244.0,
+        802.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "出生 年月",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0006",
+      "bbox": [
+        804.0,
+        244.0,
+        977.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0007",
+      "bbox": [
+        979.0,
+        244.0,
+        1146.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "参加工 作时间",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0008",
+      "bbox": [
+        1148.0,
+        244.0,
+        1324.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0009",
+      "bbox": [
+        1326.0,
+        244.0,
+        1443.0,
+        327.0
+      ],
+      "label": "key",
+      "text": "学历",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0010",
+      "bbox": [
+        1445.0,
+        244.0,
+        1699.0,
+        327.0
+      ],
+      "label": "value",
+      "text": "博士研究生",
+      "confidence": 0.9996,
+      "manual": false
+    },
+    {
+      "id": "cell_0011",
+      "bbox": [
+        1701.0,
+        244.0,
+        1846.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "毕业 时间",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0012",
+      "bbox": [
+        1848.0,
+        244.0,
+        2062.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0013",
+      "bbox": [
+        2063.0,
+        244.0,
+        2240.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "从事专业",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0014",
+      "bbox": [
+        2242.0,
+        244.0,
+        2477.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "复合材料切削 加工及刀具磨 损",
+      "confidence": 0.9992,
+      "manual": false
+    },
+    {
+      "id": "cell_0015",
+      "bbox": [
+        2479.0,
+        244.0,
+        2674.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "现专业技 术职务",
+      "confidence": 0.9998,
+      "manual": false
+    },
+    {
+      "id": "cell_0016",
+      "bbox": [
+        2676.0,
+        244.0,
+        2990.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "无",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0017",
+      "bbox": [
+        2992.0,
+        244.0,
+        3143.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "聘任 时间",
+      "confidence": 0.9997,
+      "manual": false
+    },
+    {
+      "id": "cell_0018",
+      "bbox": [
+        3145.0,
+        244.0,
+        3377.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0019",
+      "bbox": [
+        1326.0,
+        329.0,
+        1443.0,
+        415.0
+      ],
+      "label": "key",
+      "text": "学位",
+      "confidence": 1.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0020",
+      "bbox": [
+        1445.0,
+        329.0,
+        1699.0,
+        415.0
+      ],
+      "label": "value",
+      "text": "工学博士学位",
+      "confidence": 0.9973,
+      "manual": false
+    },
+    {
+      "id": "cell_0021",
+      "bbox": [
+        116.0,
+        416.0,
+        977.0,
+        474.0
+      ],
+      "label": "key",
+      "text": "主要学习经历（从大学填起）",
+      "confidence": 0.996,
+      "manual": false
+    },
+    {
+      "id": "cell_0022",
+      "bbox": [
+        979.0,
+        416.0,
+        2358.0,
+        474.0
+      ],
+      "label": "key",
+      "text": "代表性成果及主要学术贡献",
+      "confidence": 0.9995,
+      "manual": false
+    },
+    {
+      "id": "cell_0023",
+      "bbox": [
+        2360.0,
+        416.0,
+        3377.0,
+        474.0
+      ],
+      "label": "key",
+      "text": "拟开展研究工作的科学意义和学术价值",
+      "confidence": 0.9995,
+      "manual": false
+    },
+    {
+      "id": "cell_0024",
+      "bbox": [
+        116.0,
+        476.0,
+        977.0,
+        940.0
+      ],
+      "label": "value",
+      "text": "山东大学 车辆工程 大学本科 大学本科 山东大学 机械工程 硕士研究 生 硕士研究生 北京理工大学 机械 博士研究 ）博士研究生 (最高学位) 生(最高学历)",
+      "confidence": 0.9717,
+      "manual": false
+    },
+    {
+      "id": "cell_0025",
+      "bbox": [
+        979.0,
+        476.0,
+        2358.0,
+        1487.0
+      ],
+      "label": "value",
+      "text": "围绕解决PCD刀具切削Cf/SiC复合材料过程中刀具磨损严重、寿命短的问题，从材料切削机围绕复合材料切削加工机理与刀具磨损行为等关键科学与工程 理和刀具磨损机理出发，系统研究了刀具几何优化、材料优选及表面强化等技术，旨在提升 刀具寿命和加工效率。研究成果不仅为PCD刀具在Cf/SiC复合材料加工中的磨损问题提供了 经济高效的解决方案，也为高性能PCD刀具的开发开辟了新途径，具有重要的理论意义和工 程应用价值。 （1）构建了考虑纤维取向与刀具几何耦合效应的能量释放率模型。 （2）揭示了以沿晶磨损为主、解理磨损为辅的PCD刀具微观磨损机制。 （3）阐明了以塑性变形强化和位错强化为主导的激光冲击强化机制。 （4）发展了基于离子注入的PCD刀具表面改性策略。 [1]Enhancing the wear resistance of polycrystalline diamond tools in Cf/ SiC machining via ion implantation different diamond grains in milling Cf/SiC composites [3]Enhancing the wear resistance of PCD tools in cutting Cf/SiC materials  through low-energy laser shock peening [4]Formation mechanism of tearing defects in machining Nomex honeycomb core [5]一种齿距和切削速度可自适应瞬时变化的减振面铣刀",
+      "confidence": 0.9942,
+      "manual": false
+    },
+    {
+      "id": "cell_0026",
+      "bbox": [
+        2360.0,
+        476.0,
+        3377.0,
+        1183.0
+      ],
+      "label": "value",
+      "text": "问题，深入开展教学与科研工作。 教学方面，完成学科建设框 架内的教学任务，注重将科研成果及研究方法融入本科与研究 提升教学内容的前沿性与系统性，逐步形成以科研支 生课程， 撑教学、以教学反馈科研的良性循环。科研方面，依托“高效 洁净机械制造”教育部重点实验室，聚焦复合材料的切削损伤 演化机制、刀具磨损行为及其控制策略，开展极端工况下的界 面失效、磨损演化规律及多尺度建模研究，构建具有理论指导 意义与工程应用价值的复合材料加工理论体系，并推动科研成 果在高端制造业中的转化应用。",
+      "confidence": 0.9981,
+      "manual": false
+    },
+    {
+      "id": "cell_0027",
+      "bbox": [
+        116.0,
+        941.0,
+        977.0,
+        999.0
+      ],
+      "label": "key",
+      "text": "主要工作经历",
+      "confidence": 0.9998,
+      "manual": false
+    },
+    {
+      "id": "cell_0028",
+      "bbox": [
+        116.0,
+        1001.0,
+        977.0,
+        1421.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0029",
+      "bbox": [
+        2360.0,
+        1185.0,
+        3377.0,
+        1240.0
+      ],
+      "label": "key",
+      "text": "加入团队情况",
+      "confidence": 0.9983,
+      "manual": false
+    },
+    {
+      "id": "cell_0030",
+      "bbox": [
+        2360.0,
+        1241.0,
+        2674.0,
+        1302.0
+      ],
+      "label": "key",
+      "text": "加入团队名称",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0031",
+      "bbox": [
+        2676.0,
+        1241.0,
+        3377.0,
+        1302.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0032",
+      "bbox": [
+        2360.0,
+        1304.0,
+        2674.0,
+        1362.0
+      ],
+      "label": "key",
+      "text": "团队负责人姓名",
+      "confidence": 0.9985,
+      "manual": false
+    },
+    {
+      "id": "cell_0033",
+      "bbox": [
+        2676.0,
+        1304.0,
+        3377.0,
+        1362.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0034",
+      "bbox": [
+        2360.0,
+        1363.0,
+        2674.0,
+        1487.0
+      ],
+      "label": "key",
+      "text": "团队成员",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0035",
+      "bbox": [
+        2676.0,
+        1363.0,
+        3377.0,
+        1487.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0036",
+      "bbox": [
+        116.0,
+        1423.0,
+        977.0,
+        1487.0
+      ],
+      "label": "key",
+      "text": "主要学术兼职",
+      "confidence": 0.9998,
+      "manual": false
+    },
+    {
+      "id": "cell_0037",
+      "bbox": [
+        116.0,
+        1488.0,
+        977.0,
+        1887.0
+      ],
+      "label": "value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0038",
+      "bbox": [
+        979.0,
+        1488.0,
+        1383.0,
+        1571.0
+      ],
+      "label": "key",
+      "text": "教育教学工作：",
+      "confidence": 0.9994,
+      "manual": false
+    },
+    {
+      "id": "cell_0039",
+      "bbox": [
+        1385.0,
+        1488.0,
+        2358.0,
+        1571.0
+      ],
+      "label": "standalone",
+      "text": "主讲课程:年均无学时,本科授课年均无学时",
+      "confidence": 0.9823,
+      "manual": false
+    },
+    {
+      "id": "cell_0040",
+      "bbox": [
+        2360.0,
+        1488.0,
+        3377.0,
+        1887.0
+      ],
+      "label": "standalone",
+      "text": "本人承诺表中所填内容属实 申请人签字:",
+      "confidence": 0.9803,
+      "manual": false
+    },
+    {
+      "id": "cell_0041",
+      "bbox": [
+        979.0,
+        1573.0,
+        1146.0,
+        1637.0
+      ],
+      "label": "header_cell",
+      "text": "时间",
+      "confidence": 0.9998,
+      "manual": false
+    },
+    {
+      "id": "cell_0042",
+      "bbox": [
+        1148.0,
+        1573.0,
+        1699.0,
+        1637.0
+      ],
+      "label": "header_cell",
+      "text": "授课名称及其他教学任务",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0043",
+      "bbox": [
+        1701.0,
+        1573.0,
+        2002.0,
+        1637.0
+      ],
+      "label": "header_cell",
+      "text": "授课层次",
+      "confidence": 0.9998,
+      "manual": false
+    },
+    {
+      "id": "cell_0044",
+      "bbox": [
+        2004.0,
+        1573.0,
+        2180.0,
+        1637.0
+      ],
+      "label": "header_cell",
+      "text": "课程类别",
+      "confidence": 0.9998,
+      "manual": false
+    },
+    {
+      "id": "cell_0045",
+      "bbox": [
+        2182.0,
+        1573.0,
+        2358.0,
+        1637.0
+      ],
+      "label": "header_cell",
+      "text": "总学时",
+      "confidence": 0.9999,
+      "manual": false
+    },
+    {
+      "id": "cell_0046",
+      "bbox": [
+        979.0,
+        1638.0,
+        1146.0,
+        1718.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0047",
+      "bbox": [
+        1148.0,
+        1638.0,
+        1699.0,
+        1718.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0048",
+      "bbox": [
+        1701.0,
+        1638.0,
+        2002.0,
+        1718.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0049",
+      "bbox": [
+        2004.0,
+        1638.0,
+        2180.0,
+        1718.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0050",
+      "bbox": [
+        2182.0,
+        1638.0,
+        2358.0,
+        1718.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0051",
+      "bbox": [
+        979.0,
+        1720.0,
+        1146.0,
+        1805.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0052",
+      "bbox": [
+        1148.0,
+        1720.0,
+        1699.0,
+        1805.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0053",
+      "bbox": [
+        1701.0,
+        1720.0,
+        2002.0,
+        1805.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0054",
+      "bbox": [
+        2004.0,
+        1720.0,
+        2180.0,
+        1805.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0055",
+      "bbox": [
+        2182.0,
+        1720.0,
+        2358.0,
+        1805.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0056",
+      "bbox": [
+        979.0,
+        1807.0,
+        1146.0,
+        1887.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0057",
+      "bbox": [
+        1148.0,
+        1807.0,
+        1699.0,
+        1887.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0058",
+      "bbox": [
+        1701.0,
+        1807.0,
+        2002.0,
+        1887.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0059",
+      "bbox": [
+        2004.0,
+        1807.0,
+        2180.0,
+        1887.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    },
+    {
+      "id": "cell_0060",
+      "bbox": [
+        2182.0,
+        1807.0,
+        2358.0,
+        1887.0
+      ],
+      "label": "row_value",
+      "text": "",
+      "confidence": 0.0,
+      "manual": false
+    }
+  ],
+  "relationships": {
+    "key_value_pairs": [
+      {
+        "id": "kv_001",
+        "key_box_id": "cell_0001",
+        "value_box_ids": [
+          "cell_0002"
+        ]
+      },
+      {
+        "id": "kv_002",
+        "key_box_id": "cell_0003",
+        "value_box_ids": [
+          "cell_0004"
+        ]
+      },
+      {
+        "id": "kv_003",
+        "key_box_id": "cell_0005",
+        "value_box_ids": [
+          "cell_0006"
+        ]
+      },
+      {
+        "id": "kv_004",
+        "key_box_id": "cell_0007",
+        "value_box_ids": [
+          "cell_0008"
+        ]
+      },
+      {
+        "id": "kv_005",
+        "key_box_id": "cell_0009",
+        "value_box_ids": [
+          "cell_0010"
+        ]
+      },
+      {
+        "id": "kv_006",
+        "key_box_id": "cell_0019",
+        "value_box_ids": [
+          "cell_0020"
+        ]
+      },
+      {
+        "id": "kv_007",
+        "key_box_id": "cell_0011",
+        "value_box_ids": [
+          "cell_0012"
+        ]
+      },
+      {
+        "id": "kv_008",
+        "key_box_id": "cell_0013",
+        "value_box_ids": [
+          "cell_0014"
+        ]
+      },
+      {
+        "id": "kv_009",
+        "key_box_id": "cell_0015",
+        "value_box_ids": [
+          "cell_0016"
+        ]
+      },
+      {
+        "id": "kv_010",
+        "key_box_id": "cell_0017",
+        "value_box_ids": [
+          "cell_0018"
+        ]
+      },
+      {
+        "id": "kv_011",
+        "key_box_id": "cell_0023",
+        "value_box_ids": [
+          "cell_0026"
+        ]
+      },
+      {
+        "id": "kv_012",
+        "key_box_id": "cell_0030",
+        "value_box_ids": [
+          "cell_0031"
+        ]
+      },
+      {
+        "id": "kv_013",
+        "key_box_id": "cell_0032",
+        "value_box_ids": [
+          "cell_0033"
+        ]
+      },
+      {
+        "id": "kv_014",
+        "key_box_id": "cell_0034",
+        "value_box_ids": [
+          "cell_0035"
+        ]
+      },
+      {
+        "id": "kv_015",
+        "key_box_id": "cell_0022",
+        "value_box_ids": [
+          "cell_0025"
+        ]
+      },
+      {
+        "id": "kv_016",
+        "key_box_id": "cell_0021",
+        "value_box_ids": [
+          "cell_0024"
+        ]
+      },
+      {
+        "id": "kv_017",
+        "key_box_id": "cell_0027",
+        "value_box_ids": [
+          "cell_0028"
+        ]
+      },
+      {
+        "id": "kv_018",
+        "key_box_id": "cell_0036",
+        "value_box_ids": [
+          "cell_0037"
+        ]
+      }
+    ],
+    "table_groups": [
+      {
+        "id": "tg_001",
+        "header_cell_ids": [
+          "cell_0041",
+          "cell_0042",
+          "cell_0043",
+          "cell_0044",
+          "cell_0045"
+        ],
+        "rows": [
+          {
+            "row_index": 0,
+            "cell_ids": [
+              "cell_0046",
+              "cell_0047",
+              "cell_0048",
+              "cell_0049",
+              "cell_0050"
+            ]
+          },
+          {
+            "row_index": 1,
+            "cell_ids": [
+              "cell_0051",
+              "cell_0052",
+              "cell_0053",
+              "cell_0054",
+              "cell_0055"
+            ]
+          },
+          {
+            "row_index": 2,
+            "cell_ids": [
+              "cell_0056",
+              "cell_0057",
+              "cell_0058",
+              "cell_0059",
+              "cell_0060"
+            ]
+          }
+        ]
+      }
+    ],
+    "nested_values": [
+      {
+        "id": "nv_001",
+        "key_box_id": "cell_0038",
+        "selected_box_ids": [
+          "cell_0039",
+          "cell_0047",
+          "cell_0041",
+          "cell_0042",
+          "cell_0043",
+          "cell_0044",
+          "cell_0045",
+          "cell_0046",
+          "cell_0048",
+          "cell_0049",
+          "cell_0050",
+          "cell_0051",
+          "cell_0052",
+          "cell_0053",
+          "cell_0054",
+          "cell_0055",
+          "cell_0056",
+          "cell_0057",
+          "cell_0058",
+          "cell_0059",
+          "cell_0060"
+        ],
+        "included_kv_ids": [],
+        "included_tg_ids": [
+          "tg_001"
+        ]
+      },
+      {
+        "id": "nv_002",
+        "key_box_id": "cell_0029",
+        "selected_box_ids": [
+          "cell_0030",
+          "cell_0031",
+          "cell_0032",
+          "cell_0033",
+          "cell_0034",
+          "cell_0035"
+        ],
+        "included_kv_ids": [
+          "kv_012",
+          "kv_013",
+          "kv_014"
+        ],
+        "included_tg_ids": []
+      }
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-04-30T20:21:44.450901",
+    "updated_at": "2026-04-30T20:21:44.450901",
+    "status": "in_progress"
+  }
+}
